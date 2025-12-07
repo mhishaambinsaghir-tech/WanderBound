@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="WanderBound - Adventure Travel Agency. Discover extraordinary destinations and embark on unforgettable journeys around the world.">
+    <meta name="keywords" content="adventure travel, travel agency, destinations, vacation packages, world travel">
+    <meta name="author" content="WanderBound">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="WanderBound | Adventure Travel Agency">
+    <meta property="og:description" content="Discover extraordinary destinations and embark on unforgettable journeys around the world.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://wanderbound.com">
+    
+    <title>WanderBound | Adventure Travel Agency</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ============================================
+         HEADER / NAVIGATION
+         ============================================ -->
+    <header id="header" class="header">
+        <nav class="navbar">
+            <div class="container nav-container">
+                <!-- Logo -->
+                <a href="#home" class="logo">
+                    <i class="fas fa-compass"></i>
+                    <span>WanderBound</span>
+                </a>
+                
+                <!-- Desktop Navigation -->
+                <ul class="nav-menu" id="navMenu">
+                    <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="#destinations" class="nav-link">Destinations</a></li>
+                    <li class="nav-item"><a href="#packages" class="nav-link">Packages</a></li>
+                    <li class="nav-item"><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                    <li class="nav-item"><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                
+                <!-- Mobile Menu Toggle -->
+                <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ============================================
+         HERO SECTION
+         ============================================ -->
+    <section id="home" class="hero">
+        <!-- Parallax Background -->
+        <div class="hero-bg" id="heroBg"></div>
+        
+        <div class="container hero-container">
+            <!-- Left: Content -->
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Embark on Your Next
+                    <span class="accent">Adventure</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Discover extraordinary destinations and create unforgettable memories with our curated adventure travel experiences.
+                </p>
+                <div class="hero-cta">
+                    <a href="#destinations" class="btn btn-primary">Explore Destinations</a>
+                    <a href="#contact" class="btn btn-secondary">Plan Your Trip</a>
+                </div>
+            </div>
+            
+            <!-- Right: Image -->
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1682687220742-aba13b6e50ba?w=800&h=1000&fit=crop" alt="Mountain adventure landscape" loading="lazy">
+            </div>
+        </div>
+        
+        <!-- Animated Scroll Hint -->
+        <div class="scroll-hint" id="scrollHint">
+            <span>Scroll to explore</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- ============================================
+         DESTINATIONS SECTION
+         ============================================ -->
+    <section id="destinations" class="destinations">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Popular Destinations</h2>
+                <p class="section-subtitle">Explore our handpicked adventure hotspots around the globe</p>
+            </div>
+            
+            <!-- Carousel Container -->
+            <div class="carousel-wrapper">
+                <button class="carousel-btn carousel-btn-prev" id="carouselPrev" aria-label="Previous destination">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                
+                <div class="carousel" id="carousel">
+                    <!-- Destination Card 1 -->
+                    <div class="destination-card">
+                        <div class="destination-image">
+                            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&h=800&fit=crop" alt="Mountain landscape" loading="lazy">
+                        </div>
+                        <div class="destination-content">
+                            <h3 class="destination-title">Swiss Alps</h3>
+                            <p class="destination-desc">Experience breathtaking peaks, crystal-clear lakes, and charming alpine villages.</p>
+                            <div class="destination-meta">
+                                <span><i class="fas fa-map-marker-alt"></i> Switzerland</span>
+                                <span><i class="fas fa-clock"></i> 7 Days</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Destination Card 2 -->
+                    <div class="destination-card">
+                        <div class="destination-image">
+                            <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=600&h=800&fit=crop" alt="Iceland landscape" loading="lazy">
+                        </div>
+                        <div class="destination-content">
+                            <h3 class="destination-title">Iceland</h3>
+                            <p class="destination-desc">Witness the Northern Lights, geysers, and stunning volcanic landscapes.</p>
+                            <div class="destination-meta">
+                                <span><i class="fas fa-map-marker-alt"></i> Iceland</span>
+                                <span><i class="fas fa-clock"></i> 10 Days</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Destination Card 3 -->
+                    <div class="destination-card">
+                        <div class="destination-image">
+                            <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=600&h=800&fit=crop" alt="New Zealand landscape" loading="lazy">
+                        </div>
+                        <div class="destination-content">
+                            <h3 class="destination-title">New Zealand</h3>
+                            <p class="destination-desc">Explore fjords, glaciers, and lush rainforests in this adventure paradise.</p>
+                            <div class="destination-meta">
+                                <span><i class="fas fa-map-marker-alt"></i> New Zealand</span>
+                                <span><i class="fas fa-clock"></i> 14 Days</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Destination Card 4 -->
+                    <div class="destination-card">
+                        <div class="destination-image">
+                            <img src="https://images.unsplash.com/photo-1533130061792-64b345e4a833?w=600&h=800&fit=crop" alt="Patagonia landscape" loading="lazy">
+                        </div>
+                        <div class="destination-content">
+                            <h3 class="destination-title">Patagonia</h3>
+                            <p class="destination-desc">Trek through dramatic mountains, glaciers, and pristine wilderness.</p>
+                            <div class="destination-meta">
+                                <span><i class="fas fa-map-marker-alt"></i> Argentina/Chile</span>
+                                <span><i class="fas fa-clock"></i> 12 Days</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Destination Card 5 -->
+                    <div class="destination-card">
+                        <div class="destination-image">
+                            <img src="https://images.unsplash.com/photo-1609137144813-7d9921338f24?w=600&h=800&fit=crop" alt="Norway fjords" loading="lazy">
+                        </div>
+                        <div class="destination-content">
+                            <h3 class="destination-title">Norwegian Fjords</h3>
+                            <p class="destination-desc">Cruise through majestic fjords and witness stunning natural beauty.</p>
+                            <div class="destination-meta">
+                                <span><i class="fas fa-map-marker-alt"></i> Norway</span>
+                                <span><i class="fas fa-clock"></i> 8 Days</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Destination Card 6 -->
+                    <div class="destination-card">
+                        <div class="destination-image">
+                            <img src="https://images.unsplash.com/photo-1589802829985-817e51171b92?w=600&h=800&fit=crop" alt="Safari adventure" loading="lazy">
+                        </div>
+                        <div class="destination-content">
+                            <h3 class="destination-title">African Safari</h3>
+                            <p class="destination-desc">Encounter wildlife in their natural habitat across vast savannas.</p>
+                            <div class="destination-meta">
+                                <span><i class="fas fa-map-marker-alt"></i> Kenya/Tanzania</span>
+                                <span><i class="fas fa-clock"></i> 9 Days</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="carousel-btn carousel-btn-next" id="carouselNext" aria-label="Next destination">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         PACKAGES SECTION
+         ============================================ -->
+    <section id="packages" class="packages">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Adventure Packages</h2>
+                <p class="section-subtitle">Carefully crafted experiences for every type of adventurer</p>
+            </div>
+            
+            <!-- Diagonal Grid Layout -->
+            <div class="packages-grid">
+                <!-- Package 1 -->
+                <div class="package-card">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?w=600&h=700&fit=crop" alt="Trekking adventure" loading="lazy">
+                        <div class="package-badge">Popular</div>
+                    </div>
+                    <div class="package-content">
+                        <h3 class="package-title">Mountain Trekker</h3>
+                        <p class="package-price">From <span>$2,499</span></p>
+                        <p class="package-desc">Summit breathtaking peaks with expert guides, gourmet mountain cuisine, and premium camping equipment.</p>
+                        <ul class="package-features">
+                            <li><i class="fas fa-check"></i> Professional Guide</li>
+                            <li><i class="fas fa-check"></i> All Equipment Included</li>
+                            <li><i class="fas fa-check"></i> Meals & Accommodation</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-package">Book Now</a>
+                    </div>
+                </div>
+                
+                <!-- Package 2 -->
+                <div class="package-card">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=600&h=700&fit=crop" alt="Island exploration" loading="lazy">
+                    </div>
+                    <div class="package-content">
+                        <h3 class="package-title">Island Explorer</h3>
+                        <p class="package-price">From <span>$1,899</span></p>
+                        <p class="package-desc">Discover pristine beaches, vibrant coral reefs, and hidden tropical paradises on this island-hopping adventure.</p>
+                        <ul class="package-features">
+                            <li><i class="fas fa-check"></i> Snorkeling Equipment</li>
+                            <li><i class="fas fa-check"></i> Beach Resort Stay</li>
+                            <li><i class="fas fa-check"></i> Island Transfers</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-package">Book Now</a>
+                    </div>
+                </div>
+                
+                <!-- Package 3 -->
+                <div class="package-card">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=600&h=700&fit=crop" alt="Cultural journey" loading="lazy">
+                    </div>
+                    <div class="package-content">
+                        <h3 class="package-title">Cultural Odyssey</h3>
+                        <p class="package-price">From <span>$3,299</span></p>
+                        <p class="package-desc">Immerse yourself in ancient cultures, historic landmarks, and authentic local experiences across continents.</p>
+                        <ul class="package-features">
+                            <li><i class="fas fa-check"></i> Cultural Expert Guide</li>
+                            <li><i class="fas fa-check"></i> Heritage Site Access</li>
+                            <li><i class="fas fa-check"></i> Local Experiences</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-package">Book Now</a>
+                    </div>
+                </div>
+                
+                <!-- Package 4 -->
+                <div class="package-card">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1530789253388-582c481c54b0?w=600&h=700&fit=crop" alt="Wildlife safari" loading="lazy">
+                        <div class="package-badge">Best Value</div>
+                    </div>
+                    <div class="package-content">
+                        <h3 class="package-title">Wildlife Safari</h3>
+                        <p class="package-price">From <span>$4,199</span></p>
+                        <p class="package-desc">Witness the Big Five and experience the raw beauty of African wilderness with luxury lodge accommodation.</p>
+                        <ul class="package-features">
+                            <li><i class="fas fa-check"></i> Game Drives</li>
+                            <li><i class="fas fa-check"></i> Luxury Lodge Stay</li>
+                            <li><i class="fas fa-check"></i> Photography Guide</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-package">Book Now</a>
+                    </div>
+                </div>
+                
+                <!-- Package 5 -->
+                <div class="package-card">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1483921020237-2ff51e8e4b22?w=600&h=700&fit=crop" alt="Northern lights" loading="lazy">
+                    </div>
+                    <div class="package-content">
+                        <h3 class="package-title">Aurora Chaser</h3>
+                        <p class="package-price">From <span>$2,799</span></p>
+                        <p class="package-desc">Hunt for the Northern Lights in the Arctic Circle with husky sledding, ice hotels, and magical winter experiences.</p>
+                        <ul class="package-features">
+                            <li><i class="fas fa-check"></i> Aurora Hunting Tours</li>
+                            <li><i class="fas fa-check"></i> Winter Activities</li>
+                            <li><i class="fas fa-check"></i> Ice Hotel Experience</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-package">Book Now</a>
+                    </div>
+                </div>
+                
+                <!-- Package 6 -->
+                <div class="package-card">
+                    <div class="package-image">
+                        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600&h=700&fit=crop" alt="Road trip adventure" loading="lazy">
+                    </div>
+                    <div class="package-content">
+                        <h3 class="package-title">Epic Road Trip</h3>
+                        <p class="package-price">From <span>$1,599</span></p>
+                        <p class="package-desc">Freedom to explore at your own pace with curated routes, camper van rental, and hidden gems off the beaten path.</p>
+                        <ul class="package-features">
+                            <li><i class="fas fa-check"></i> Camper Van Rental</li>
+                            <li><i class="fas fa-check"></i> Route Planning</li>
+                            <li><i class="fas fa-check"></i> 24/7 Support</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-package">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         TESTIMONIALS SECTION
+         ============================================ -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Traveler Stories</h2>
+                <p class="section-subtitle">Hear from adventurers who trusted us with their journey</p>
+            </div>
+            
+            <!-- Masonry Layout -->
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"WanderBound made our dream trip to Patagonia absolutely unforgettable. Every detail was perfectly planned, and our guide was phenomenal!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/150?img=33" alt="Sarah Johnson" loading="lazy">
+                        <div class="author-info">
+                            <h4>Sarah Johnson</h4>
+                            <p>Patagonia Trekker</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The African safari exceeded all expectations. We saw the Big Five, stayed in incredible lodges, and created memories that will last a lifetime. Truly magical!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/150?img=12" alt="Michael Chen" loading="lazy">
+                        <div class="author-info">
+                            <h4>Michael Chen</h4>
+                            <p>Safari Explorer</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Iceland was breathtaking! From the Northern Lights to the geysers, every moment was pure magic."</p>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/150?img=47" alt="Emma Rodriguez" loading="lazy">
+                        <div class="author-info">
+                            <h4>Emma Rodriguez</h4>
+                            <p>Aurora Chaser</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 4 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The Swiss Alps trek was challenging but incredibly rewarding. The views were spectacular, and the local hospitality was heartwarming. WanderBound thought of everything!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/150?img=68" alt="David Kim" loading="lazy">
+                        <div class="author-info">
+                            <h4>David Kim</h4>
+                            <p>Mountain Trekker</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 5 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Our island-hopping adventure was pure paradise. Crystal-clear waters, pristine beaches, and the most amazing sunsets!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/150?img=27" alt="Lisa Thompson" loading="lazy">
+                        <div class="author-info">
+                            <h4>Lisa Thompson</h4>
+                            <p>Island Explorer</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 6 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"An incredible cultural journey through Asia. The guides were knowledgeable, the experiences authentic, and the memories priceless. Highly recommend WanderBound!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://i.pravatar.cc/150?img=58" alt="James Wilson" loading="lazy">
+                        <div class="author-info">
+                            <h4>James Wilson</h4>
+                            <p>Cultural Traveler</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         GALLERY SECTION
+         ============================================ -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Adventure Gallery</h2>
+                <p class="section-subtitle">A glimpse into the extraordinary experiences that await you</p>
+            </div>
+            
+            <!-- Pinterest-Style Photo Grid -->
+            <div class="gallery-grid">
+                <div class="gallery-item gallery-item-tall" data-caption="Summit of Mount Kilimanjaro">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&h=900&fit=crop" alt="Mountain peak" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Summit of Mount Kilimanjaro</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-caption="Northern Lights in Iceland">
+                    <img src="https://images.unsplash.com/photo-1579033461380-adb47c3eb938?w=600&h=600&fit=crop" alt="Aurora borealis" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Northern Lights in Iceland</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item gallery-item-wide" data-caption="Safari sunset in Kenya">
+                    <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=900&h=600&fit=crop" alt="African savanna" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Safari sunset in Kenya</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-caption="Swiss Alpine village">
+                    <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=600&h=600&fit=crop" alt="Alpine village" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Swiss Alpine village</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item gallery-item-tall" data-caption="Tropical paradise beach">
+                    <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=600&h=900&fit=crop" alt="Tropical beach" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Tropical paradise beach</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-caption="Machu Picchu at dawn">
+                    <img src="https://images.unsplash.com/photo-1587595431973-160d0d94add1?w=600&h=600&fit=crop" alt="Machu Picchu" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Machu Picchu at dawn</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item gallery-item-wide" data-caption="Norwegian fjords">
+                    <img src="https://images.unsplash.com/photo-1601439678777-b2b3c56fa627?w=900&h=600&fit=crop" alt="Norwegian fjords" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Norwegian fjords</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-caption="Desert dunes adventure">
+                    <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=600&h=600&fit=crop" alt="Desert dunes" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Desert dunes adventure</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item gallery-item-tall" data-caption="Ancient temple ruins">
+                    <img src="https://images.unsplash.com/photo-1548013146-72479768bada?w=600&h=900&fit=crop" alt="Temple ruins" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Ancient temple ruins</p>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         CONTACT / BOOKING SECTION
+         ============================================ -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Plan Your Adventure</h2>
+                <p class="section-subtitle">Let's create your perfect journey together</p>
+            </div>
+            
+            <!-- Split Layout: Form + Info -->
+            <div class="contact-wrapper">
+                <!-- Left: Contact Form -->
+                <div class="contact-form-container">
+                    <form id="contactForm" class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                                <span class="error-message" id="emailError"></span>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone">
+                                <span class="error-message" id="phoneError"></span>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="destination">Destination</label>
+                                <select id="destination" name="destination">
+                                    <option value="">Select a destination</option>
+                                    <option value="swiss-alps">Swiss Alps</option>
+                                    <option value="iceland">Iceland</option>
+                                    <option value="new-zealand">New Zealand</option>
+                                    <option value="patagonia">Patagonia</option>
+                                    <option value="norway">Norwegian Fjords</option>
+                                    <option value="safari">African Safari</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="date">Preferred Travel Date</label>
+                                <input type="date" id="date" name="date">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="travelers">Number of Travelers</label>
+                            <input type="number" id="travelers" name="travelers" min="1" max="20" value="2">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Tell Us About Your Dream Adventure *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <span class="error-message" id="messageError"></span>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-submit">
+                            <span>Send Inquiry</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                        
+                        <div class="form-status" id="formStatus"></div>
+                    </form>
+                </div>
+                
+                <!-- Right: Contact Info -->
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>Visit Us</h3>
+                            <p>123 Adventure Boulevard<br>San Francisco, CA 94102<br>United States</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>Call Us</h3>
+                            <p><a href="tel:+15551234567">+1 (555) 123-4567</a></p>
+                            <p class="info-subtext">Mon-Fri: 9AM - 6PM PST</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>Email Us</h3>
+                            <p><a href="mailto:hello@wanderbound.com">hello@wanderbound.com</a></p>
+                            <p class="info-subtext">We'll respond within 24 hours</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>Office Hours</h3>
+                            <p>Monday - Friday: 9:00 AM - 6:00 PM<br>
+                            Saturday: 10:00 AM - 4:00 PM<br>
+                            Sunday: Closed</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <h3>Follow Our Adventures</h3>
+                        <div class="social-icons">
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                            <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         CTA FOOTER
+         ============================================ -->
+    <footer class="footer">
+        <div class="footer-cta">
+            <div class="container">
+                <h2 class="footer-title">Ready to Start Your Adventure?</h2>
+                <p class="footer-subtitle">Join thousands of satisfied travelers who've discovered the world with WanderBound</p>
+                <a href="#contact" class="btn btn-cta">
+                    <span>Plan Your Trip Now</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-brand">
+                        <a href="#home" class="footer-logo">
+                            <i class="fas fa-compass"></i>
+                            <span>WanderBound</span>
+                        </a>
+                        <p class="footer-tagline">Your gateway to extraordinary adventures</p>
+                    </div>
+                    
+                    <div class="footer-links">
+                        <div class="footer-column">
+                            <h4>Quick Links</h4>
+                            <ul>
+                                <li><a href="#home">Home</a></li>
+                                <li><a href="#destinations">Destinations</a></li>
+                                <li><a href="#packages">Packages</a></li>
+                                <li><a href="#gallery">Gallery</a></li>
+                            </ul>
+                        </div>
+                        
+                        <div class="footer-column">
+                            <h4>Company</h4>
+                            <ul>
+                                <li><a href="#about">About Us</a></li>
+                                <li><a href="#contact">Contact</a></li>
+                                <li><a href="#careers">Careers</a></li>
+                                <li><a href="#blog">Blog</a></li>
+                            </ul>
+                        </div>
+                        
+                        <div class="footer-column">
+                            <h4>Support</h4>
+                            <ul>
+                                <li><a href="#faq">FAQ</a></li>
+                                <li><a href="#terms">Terms & Conditions</a></li>
+                                <li><a href="#privacy">Privacy Policy</a></li>
+                                <li><a href="#sitemap">Sitemap</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-copyright">
+                    <p>&copy; 2025 WanderBound Adventure Travel Agency. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================
+         LIGHTBOX MODAL
+         ============================================ -->
+    <div id="lightbox" class="lightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">
+            <i class="fas fa-times"></i>
+        </button>
+        <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        <div class="lightbox-content">
+            <img id="lightboxImage" src="" alt="">
+            <p id="lightboxCaption" class="lightbox-caption"></p>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
